@@ -233,7 +233,7 @@ async function test(){
 $('#courses').onclick=()=>$('#chooser').showModal();$('#dismiss').onclick=()=>$('#chooser').close();
 for(const [id,names] of Object.entries({...{ru:['Russisch','Russian'],'it':["Italiaans", "Italian"]},...window.courseDirectory})){
  if(!/^[a-z]{2}$/.test(id))continue;
- const a=document.createElement('a');a.textContent=(id==='it'?'✓ ':'')+names[0];a.href='https://verdanskio.github.io/freeusuu'+(id==='ru'?'':'-'+id)+'/index.html';$('#catalog').append(a);
+ const a=document.createElement('a');a.textContent=(id==='it'?'✓ ':'')+names[0];a.href='https://bomasaucesays.github.io/freeusuu'+(id==='ru'?'':'-'+id)+'/index.html';$('#catalog').append(a);
 }
 if(testing)test();else showList();
 
